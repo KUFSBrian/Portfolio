@@ -1,0 +1,247 @@
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap');
+*{box-sizing:border-box;margin:0;padding:0;}
+body{background:#1a3a6a;color:#e8e8d0;font-family:'Press Start 2P',monospace;}
+.hero{background:#2a6ac8;padding:32px 24px 24px;border-bottom:3px solid #f5c542;position:relative;overflow:hidden;}
+.hero-sky{position:absolute;top:0;left:0;width:100%;height:100%;pointer-events:none;}
+.hero-inner{position:relative;z-index:2;display:flex;align-items:center;justify-content:center;gap:20px;flex-wrap:wrap;}
+.hero-text{display:inline-block;background:rgba(0,0,0,0.72);border:2px solid #f5c542;padding:14px 24px;}
+.hero-name{font-size:13px;color:#f5c542;line-height:1.8;margin-bottom:6px;}
+.hero-title{font-size:7px;color:#fffde7;line-height:2.2;}
+.hero-divider{width:160px;height:2px;background:repeating-linear-gradient(90deg,#f5c542 0,#f5c542 8px,transparent 8px,transparent 16px);margin:14px auto 0;}
+.section{padding:28px 24px;max-width:960px;margin:0 auto;}
+.section-title{font-size:11px;color:#f5c542;margin-bottom:20px;text-shadow:2px 2px #7a5c00;}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px;}
+.card{background:#0d1a0d;border:3px solid #3a5a3a;padding:18px;transition:border-color 0.2s;}
+.card:hover{border-color:#5dff6e;}
+.card-title{font-size:9px;color:#5dff6e;margin-bottom:8px;line-height:1.8;}
+.card-desc{font-size:7px;color:#c8e6c9;line-height:2.2;margin-bottom:14px;}
+.card-link{font-family:'Press Start 2P',monospace;font-size:7px;background:#1a3a1a;color:#5dff6e;border:2px solid #5dff6e;padding:7px 11px;cursor:pointer;text-decoration:none;display:inline-block;}
+.card-link:hover{background:#5dff6e;color:#0a0a1a;}
+.card-link.play{border-color:#f5c542;color:#f5c542;background:#1a1a00;margin-right:6px;}
+.card-link.play:hover{background:#f5c542;color:#0a0a1a;}
+.card-scene{width:100%;height:110px;margin-bottom:12px;overflow:hidden;border:2px solid #2a4a2a;}
+.coming-soon{opacity:0.5;}
+.coming-soon .card-title{color:#3a5a3a;}
+.coming-soon-badge{font-size:6px;color:#ff8800;border:1px solid #ff8800;padding:2px 6px;display:inline-block;margin-bottom:8px;}
+.footer{text-align:center;padding:20px;border-top:2px solid #1a2a4a;background:#0d1830;}
+.footer-text{font-size:6px;color:#3a5a8a;}
+</style>
+
+<div style="background:#1a3a6a;min-height:100vh;">
+
+<div class="hero">
+  <svg class="hero-sky" viewBox="0 0 900 160" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice">
+    <rect width="900" height="160" fill="#2a6ac8"/>
+    <rect x="30" y="18" width="110" height="36" fill="#e8ecf8" rx="18"/>
+    <rect x="20" y="28" width="130" height="26" fill="#f0f4fc" rx="13"/>
+    <rect x="50" y="12" width="70" height="24" fill="#e8ecf8" rx="12"/>
+    <rect x="280" y="22" width="140" height="38" fill="#e0e8f4" rx="19"/>
+    <rect x="268" y="32" width="164" height="26" fill="#eaf0fa" rx="13"/>
+    <rect x="300" y="14" width="100" height="22" fill="#e0e8f4" rx="11"/>
+    <rect x="580" y="16" width="120" height="34" fill="#e8ecf8" rx="17"/>
+    <rect x="568" y="26" width="144" height="24" fill="#f0f4fc" rx="12"/>
+    <rect x="750" y="20" width="100" height="32" fill="#e0e8f4" rx="16"/>
+    <rect x="738" y="30" width="124" height="22" fill="#eaf0fa" rx="11"/>
+    <rect x="820" y="8" width="44" height="44" fill="#fffde7" rx="4"/>
+    <rect x="828" y="2" width="28" height="8" fill="#fffde7" rx="2"/>
+    <polygon points="0,138 60,98 120,138" fill="#1a3a6a" opacity=".5"/>
+    <polygon points="80,138 160,88 240,138" fill="#1e3e70" opacity=".5"/>
+    <polygon points="660,138 740,92 820,138" fill="#1a3a6a" opacity=".5"/>
+    <polygon points="750,138 840,82 900,138" fill="#1e3e70" opacity=".5"/>
+    <rect x="0" y="136" width="900" height="24" fill="#1a5a9a" opacity=".7"/>
+    <rect x="0" y="136" width="900" height="6" fill="#2a7abb" opacity=".5"/>
+  </svg>
+
+  <div class="hero-inner">
+    <!-- PIXEL AVATAR -->
+    <svg width="110" height="160" viewBox="100 60 200 340" xmlns="http://www.w3.org/2000/svg" style="position:relative;z-index:2;flex-shrink:0;image-rendering:pixelated;">
+      <!-- HAIR brown -->
+      <rect x="136" y="80" width="88" height="12" fill="#5a3010"/>
+      <rect x="128" y="88" width="104" height="16" fill="#5a3010"/>
+      <rect x="124" y="100" width="16" height="12" fill="#5a3010"/>
+      <rect x="220" y="100" width="16" height="12" fill="#5a3010"/>
+      <rect x="124" y="112" width="12" height="20" fill="#5a3010"/>
+      <rect x="224" y="112" width="12" height="20" fill="#5a3010"/>
+      <rect x="148" y="72" width="16" height="12" fill="#6a3818"/>
+      <rect x="176" y="68" width="20" height="14" fill="#6a3818"/>
+      <rect x="200" y="72" width="16" height="12" fill="#6a3818"/>
+      <!-- HEAD skin -->
+      <rect x="136" y="100" width="88" height="80" fill="#f0c898"/>
+      <rect x="128" y="108" width="12" height="60" fill="#f0c898"/>
+      <rect x="220" y="108" width="12" height="60" fill="#f0c898"/>
+      <!-- EARS -->
+      <rect x="124" y="128" width="12" height="16" fill="#e8b880"/>
+      <rect x="224" y="128" width="12" height="16" fill="#e8b880"/>
+      <!-- EYEBROWS -->
+      <rect x="144" y="116" width="28" height="6" fill="#5a3010"/>
+      <rect x="188" y="116" width="28" height="6" fill="#5a3010"/>
+      <!-- EYES white -->
+      <rect x="144" y="126" width="28" height="20" fill="#fff"/>
+      <rect x="188" y="126" width="28" height="20" fill="#fff"/>
+      <!-- iris blue -->
+      <rect x="150" y="128" width="16" height="16" fill="#3a7acc"/>
+      <rect x="194" y="128" width="16" height="16" fill="#3a7acc"/>
+      <!-- pupil -->
+      <rect x="154" y="130" width="8" height="10" fill="#1a1a2a"/>
+      <rect x="198" y="130" width="8" height="10" fill="#1a1a2a"/>
+      <!-- shine -->
+      <rect x="158" y="131" width="3" height="3" fill="#fff"/>
+      <rect x="202" y="131" width="3" height="3" fill="#fff"/>
+      <!-- eyelid -->
+      <rect x="144" y="126" width="28" height="4" fill="#d4a070"/>
+      <rect x="188" y="126" width="28" height="4" fill="#d4a070"/>
+      <!-- NOSE -->
+      <rect x="172" y="148" width="16" height="8" fill="#d4906a"/>
+      <rect x="168" y="154" width="8" height="6" fill="#c87a58"/>
+      <rect x="184" y="154" width="8" height="6" fill="#c87a58"/>
+      <!-- MOUTH smile -->
+      <rect x="156" y="166" width="48" height="6" fill="#c87060"/>
+      <rect x="160" y="166" width="40" height="4" fill="#f8f0e8"/>
+      <rect x="152" y="164" width="8" height="4" fill="#c87060"/>
+      <rect x="200" y="164" width="8" height="4" fill="#c87060"/>
+      <!-- CHIN -->
+      <rect x="136" y="172" width="88" height="16" fill="#f0c898"/>
+      <rect x="140" y="184" width="80" height="8" fill="#e8b880"/>
+      <!-- NECK -->
+      <rect x="160" y="180" width="40" height="24" fill="#f0c898"/>
+      <!-- ROYAL BLUE SHIRT -->
+      <rect x="136" y="200" width="88" height="12" fill="#2a52c8"/>
+      <polygon points="160,204 180,220 136,208" fill="#1e44b0"/>
+      <polygon points="200,204 180,220 224,208" fill="#1e44b0"/>
+      <!-- GOLD TIE -->
+      <rect x="174" y="208" width="12" height="60" fill="#c8a020"/>
+      <rect x="170" y="208" width="20" height="8" fill="#c8a020"/>
+      <polygon points="170,268 186,290 202,268" fill="#c8a020"/>
+      <!-- NAVY COAT body -->
+      <rect x="92" y="204" width="176" height="160" fill="#1a2a5a"/>
+      <!-- lapels -->
+      <polygon points="136,204 160,204 136,270" fill="#243470"/>
+      <polygon points="224,204 200,204 224,270" fill="#243470"/>
+      <!-- shirt showing centre -->
+      <rect x="136" y="204" width="88" height="160" fill="#2a52c8"/>
+      <!-- coat sides over shirt -->
+      <rect x="92" y="204" width="52" height="160" fill="#1a2a5a"/>
+      <rect x="216" y="204" width="52" height="160" fill="#1a2a5a"/>
+      <!-- centre overlaps -->
+      <rect x="136" y="240" width="20" height="124" fill="#1a2a5a"/>
+      <rect x="204" y="240" width="20" height="124" fill="#1a2a5a"/>
+      <!-- pockets -->
+      <rect x="104" y="300" width="36" height="24" fill="#152248"/>
+      <rect x="104" y="296" width="36" height="6" fill="#0e1838"/>
+      <rect x="220" y="300" width="36" height="24" fill="#152248"/>
+      <rect x="220" y="296" width="36" height="6" fill="#0e1838"/>
+      <!-- pocket square gold -->
+      <rect x="108" y="298" width="16" height="10" fill="#f5c542"/>
+      <!-- buttons gold -->
+      <rect x="176" y="264" width="8" height="8" fill="#c8a020"/>
+      <rect x="176" y="284" width="8" height="8" fill="#c8a020"/>
+      <rect x="176" y="304" width="8" height="8" fill="#c8a020"/>
+      <!-- coat collar -->
+      <rect x="136" y="200" width="16" height="44" fill="#243470" transform="rotate(10 144 222)"/>
+      <rect x="208" y="200" width="16" height="44" fill="#243470" transform="rotate(-10 216 222)"/>
+      <!-- shoulders -->
+      <rect x="92" y="210" width="52" height="6" fill="#0e1838"/>
+      <rect x="216" y="210" width="52" height="6" fill="#0e1838"/>
+      <!-- LEFT ARM navy -->
+      <rect x="60" y="210" width="40" height="140" fill="#1a2a5a"/>
+      <rect x="56" y="210" width="8" height="140" fill="#152248"/>
+      <!-- left cuff blue -->
+      <rect x="56" y="336" width="44" height="16" fill="#2a52c8"/>
+      <!-- left hand -->
+      <rect x="56" y="350" width="44" height="28" fill="#f0c898"/>
+      <!-- RIGHT ARM navy -->
+      <rect x="260" y="210" width="40" height="140" fill="#1a2a5a"/>
+      <rect x="296" y="210" width="8" height="140" fill="#152248"/>
+      <!-- right cuff blue -->
+      <rect x="260" y="336" width="44" height="16" fill="#2a52c8"/>
+      <!-- right hand -->
+      <rect x="260" y="350" width="44" height="28" fill="#f0c898"/>
+      <!-- book in right hand -->
+      <rect x="278" y="330" width="48" height="56" fill="#f8f0d8"/>
+      <rect x="278" y="330" width="48" height="56" fill="none" stroke="#c8a860" stroke-width="2"/>
+      <rect x="278" y="330" width="6" height="56" fill="#c8a860"/>
+      <rect x="288" y="342" width="28" height="3" fill="#8a8a9a" opacity=".6"/>
+      <rect x="288" y="350" width="24" height="3" fill="#8a8a9a" opacity=".6"/>
+      <rect x="288" y="358" width="26" height="3" fill="#8a8a9a" opacity=".6"/>
+      <rect x="288" y="366" width="20" height="3" fill="#8a8a9a" opacity=".6"/>
+      <!-- TROUSERS charcoal -->
+      <rect x="120" y="360" width="120" height="28" fill="#2a2a3a"/>
+      <rect x="120" y="376" width="56" height="24" fill="#2a2a3a"/>
+      <rect x="184" y="376" width="56" height="24" fill="#2a2a3a"/>
+      <!-- SHOES dark brown -->
+      <rect x="112" y="396" width="68" height="20" fill="#3a2010"/>
+      <rect x="180" y="396" width="68" height="20" fill="#3a2010"/>
+      <rect x="108" y="400" width="14" height="14" fill="#3a2010"/>
+      <rect x="238" y="400" width="14" height="14" fill="#3a2010"/>
+    </svg>
+
+    <!-- NAME BOX -->
+    <div class="hero-text">
+      <div class="hero-name">Brian Bachman</div>
+      <div class="hero-title">Assistant Professor,<br>Kyoto University of Foreign Studies</div>
+    </div>
+  </div>
+  <div class="hero-divider"></div>
+</div>
+
+<div class="section">
+  <div class="section-title">Projects</div>
+  <div class="cards">
+
+    <div class="card">
+      <div class="card-scene">
+        <svg width="100%" height="110" viewBox="0 0 300 110" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice">
+          <rect width="300" height="110" fill="#b84a10"/>
+          <rect x="40" y="0" width="40" height="110" fill="#111" opacity=".6"/>
+          <rect x="120" y="0" width="30" height="110" fill="#1a1a1a" opacity=".5"/>
+          <rect x="0" y="56" width="300" height="54" fill="#d8b85a"/>
+          <rect x="20" y="38" width="150" height="28" fill="#b0b0b0" transform="rotate(-10 95 52)"/>
+          <rect x="30" y="40" width="14" height="32" fill="#cc2200"/>
+          <rect x="24" y="30" width="26" height="16" fill="#ff5500"/>
+          <rect x="18" y="20" width="38" height="13" fill="#ff7700" opacity=".9"/>
+          <rect x="12" y="10" width="50" height="12" fill="#ffaa00" opacity=".7"/>
+          <polygon points="155,48 235,30 250,45 163,62" fill="#aaa"/>
+          <rect x="238" y="58" width="8" height="14" fill="#5a3a10"/>
+          <rect x="226" y="50" width="30" height="11" fill="#2a6a0a"/>
+          <rect x="230" y="40" width="22" height="12" fill="#3a8a18"/>
+          <rect x="248" y="46" width="16" height="30" fill="#1a0a00"/>
+          <rect x="200" y="66" width="24" height="5" fill="#888"/>
+          <rect x="140" y="70" width="18" height="5" fill="#777"/>
+        </svg>
+      </div>
+      <div class="card-title">Island Survival Game</div>
+      <div class="card-desc">AI-powered classroom survival game motivating ESL learners through cooperative decision-making, pixel art, and speech narration.</div>
+      <div>
+        <a class="card-link play" href="https://kufsbrian.github.io/Island-Survival/" target="_blank">▶ PLAY</a>
+        <a class="card-link" href="https://github.com/KUFSBrian/Island-Survival" target="_blank">CODE</a>
+      </div>
+    </div>
+
+    <div class="card coming-soon">
+      <div class="coming-soon-badge">COMING SOON</div>
+      <div class="card-scene" style="background:#0a0a0a;display:flex;align-items:center;justify-content:center;">
+        <div style="font-size:24px;color:#1a2a1a;font-family:'Press Start 2P',monospace">?</div>
+      </div>
+      <div class="card-title">Next Project</div>
+      <div class="card-desc">More classroom tools and ESL research projects coming soon.</div>
+    </div>
+
+    <div class="card coming-soon">
+      <div class="coming-soon-badge">COMING SOON</div>
+      <div class="card-scene" style="background:#0a0a0a;display:flex;align-items:center;justify-content:center;">
+        <div style="font-size:24px;color:#1a2a1a;font-family:'Press Start 2P',monospace">?</div>
+      </div>
+      <div class="card-title">Next Project</div>
+      <div class="card-desc">More classroom tools and ESL research projects coming soon.</div>
+    </div>
+
+  </div>
+</div>
+
+<div class="footer">
+  <div class="footer-text">Brian Bachman — Kyoto University of Foreign Studies</div>
+</div>
+
+</div>
